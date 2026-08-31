@@ -125,6 +125,6 @@ The next phase of the project can include:
 
 ## Author
 
-**Priyanka Agwan**
+**Akanksha Gaikwad**
 
 Data Science Advanced Programming – IBM
